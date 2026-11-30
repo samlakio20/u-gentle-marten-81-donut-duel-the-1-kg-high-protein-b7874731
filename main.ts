@@ -1,4 +1,4 @@
-// Donut Duel: The 1 kg High-Protein Recipe
+// Donut Duel: The 1 kg High-Protein Recipe — brown-butter vanilla donuts.
 // Writes one complete donut recipe to $MAKEFUN_OUTPUT_DIR/entry.txt.
 // Deterministic: the same bytes on every run. Stdlib only.
 import { mkdirSync, writeFileSync } from "node:fs";
