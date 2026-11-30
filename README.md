@@ -1,5 +1,9 @@
 # Donut Duel: The 1 kg High-Protein Recipe
 
+[![make.fun](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731.svg)](https://make.fun/r/b8eb5nb3)
+[![rank](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/samlakio20/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/rank.svg)](https://make.fun/competitions/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![reward](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/samlakio20/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/reward.svg)](https://make.fun/competitions/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+
 One complete donut recipe for 1 kg of high-protein flour, written by `main.ts`
 to `$MAKEFUN_OUTPUT_DIR/entry.txt` (970 characters, inside the 1–1000 gate).
 
